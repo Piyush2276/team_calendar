@@ -1,0 +1,81 @@
+<mvc:View
+    controllerName="team.teamcalendarui.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:unified="sap.ui.unified">
+
+    <VBox id="mainVBox">
+        <!-- Top Toolbar -->
+        <Toolbar>
+            <Title text="Team Calendar" level="H2" />
+            <ToolbarSpacer />
+            <Button
+                text="Add Employee"
+                type="Emphasized"
+                press="onAddEmployee" />
+        </Toolbar>
+
+    <PlanningCalendar
+        id="planningCalendar"
+        viewKey="Month"
+        rows="{
+            path: '/Employees',
+            parameters: { $expand: 'shifts' }
+        }">
+
+        <rows>
+            <PlanningCalendarRow
+                id="employeeRow"
+                appointments="{shifts}">
+
+                <headerContent>
+                    <HBox
+                        id="employeeHeaderBox"
+                        alignItems="Center"
+                        class="sapUiTinyMargin">
+
+                        <!-- Employee Photo -->
+                        <Avatar
+                        id="employeeAvatar"
+                        src="{photo}"
+                        displaySize="S"
+                        class="sapUiTinyMarginEnd" />
+
+                        <!-- Employee Details -->
+                        <VBox id="employeeDetailsBox">
+
+                            <Text
+                                id="employeeNameText"
+                                text="{name}" />
+
+                            <Text
+                                id="employeeRoleText"
+                                text="{role}" />
+
+                            <Link
+                                id="employeeEmailLink"
+                                text="{email}"
+                                href="{= 'mailto:' + ${email} }" />
+
+                        </VBox>
+
+                    </HBox>
+                </headerContent>
+
+                
+                <appointments>
+                    <unified:CalendarAppointment
+                        id="employeeAppointment"
+                        startDate="{startDateTime}"
+                        endDate="{endDateTime}"
+                        title="{status}"
+                        type="Type01"/>
+                </appointments>
+
+            </PlanningCalendarRow>
+        </rows>
+
+    </PlanningCalendar>
+    </VBox>
+
+</mvc:View>

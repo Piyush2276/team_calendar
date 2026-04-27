@@ -1,0 +1,33 @@
+### Get all employees
+GET http://localhost:4004/odata/v4/calendar/Employees
+
+### POST new employee
+POST http://localhost:4004/odata/v4/calendar/Employees
+Content-Type: application/json
+
+{
+  "employeeId": "EMP001",
+  "name": "John Doe",
+  "email": "john@gmail.com",
+  "phoneNo":"+91-8252944800",
+  "role": "EMPLOYEE",
+  "photo": "https://randomuser.me/api/portraits/men/1.jpg",
+  "status": "ACTIVE",
+  "dateOfJoining": "2024-01-10",
+  "workLocation": "Bangalore",
+  "salary": 50000
+}
+
+### delete employess 
+DELETE http://localhost:4004/odata/v4/calendar/Employees('EMP001')
+
+### post photo
+POST http://localhost:4004/odata/v4/calendar/Employees
+Content-Type: application/json
+
+{
+  "employeeId": "EMP001",
+  "name": "John Doe",
+  "role": "EMPLOYEE",
+  "photo": "https://randomuser.me/api/portraits/men/1.jpg"
+}

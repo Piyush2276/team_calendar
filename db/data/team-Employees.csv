@@ -1,0 +1,11 @@
+employeeId,name,email,phoneNo,photo,role,status,dateOfJoining,workLocatihttpson,salary
+EMP001,John Doe,john.doe@test.com,9876543210,://randomuser.me/api/portraits/men/1.jpg,EMPLOYEE,ACTIVE,2022-01-10,Delhi,45000
+EMP002,Ravi Sharma,ravi.sharma@test.com,9876543211,https://randomuser.me/api/portraits/men/2.jpg,MANAGER,ACTIVE,2021-03-15,Mumbai,75000
+EMP003,Amit Verma,amit.verma@test.com,9876543212,https://randomuser.me/api/portraits/men/3.jpg,EMPLOYEE,ACTIVE,2023-07-01,Bangalore,48000
+EMP004,Sneha Kapoor,sneha.kapoor@test.com,9876543213,https://randomuser.me/api/portraits/women/1.jpg,EMPLOYEE,ACTIVE,2022-11-20,Hyderabad,50000
+EMP005,Anjali Mehta,anjali.mehta@test.com,9876543214,https://randomuser.me/api/portraits/women/2.jpg,HR,ACTIVE,2020-05-05,Pune,60000
+EMP006,Rohan Singh,rohan.singh@test.com,9876543215,https://randomuser.me/api/portraits/men/4.jpg,EMPLOYEE,ACTIVE,2023-02-18,Chennai,47000
+EMP007,Neha Jain,neha.jain@test.com,9876543216,https://randomuser.me/api/portraits/women/3.jpg,EMPLOYEE,ACTIVE,2021-09-12,Kolkata,52000
+EMP008,Arjun Patel,arjun.patel@test.com,9876543217,https://randomuser.me/api/portraits/men/5.jpg,TEAM LEAD,ACTIVE,2019-06-25,Noida,68000
+EMP009,Pooja Gupta,pooja.gupta@test.com,9876543218,https://randomuser.me/api/portraits/women/4.jpg,EMPLOYEE,ACTIVE,2022-04-30,Jaipur,46000
+EMP010,Vikram Rao,vikram.rao@test.com,9876543219,https://randomuser.me/api/portraits/men/6.jpg,EMPLOYEE,ACTIVE,2020-12-01,Ahmedabad,49000
